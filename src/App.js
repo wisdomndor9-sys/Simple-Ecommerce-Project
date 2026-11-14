@@ -1,6 +1,5 @@
 import './App.css';
 import CreateProduct from './Components/CreateProducts/CreateProduct';
-import FilterProduct from './Components/FilterProduct/FilterProduct';
 import Products from './Components/Products/Products';
 import { useState } from 'react';
 
